@@ -890,7 +890,7 @@ abstract class ChaCha20Cipher extends CipherSpi {
         // Perform 10 iterations of the 8 quarter round set
         for (int round = 0; round < 10; round++) {
             ws00 += ws04;
-            ws12 = Integer.rotateLeft(ws12 ^ ws00, 12);
+            ws12 = Integer.rotateLeft(ws12 ^ ws00, 16);
 
             ws08 += ws12;
             ws04 = Integer.rotateLeft(ws04 ^ ws08, 12);
